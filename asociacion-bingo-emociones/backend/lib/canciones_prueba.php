@@ -7,140 +7,140 @@ function canciones_prueba(): array
         [
             'id' => 1,
             'title' => 'Ventolà',
-            'artist' => null,
+            'artist' => 'Serko',
             'audio' => '/audio/' . rawurlencode('Ventolà.mp3'),
             'active' => true
         ],
         [
             'id' => 2,
-            'title' => 'AguaFresca',
-            'artist' => null,
+            'title' => 'Agua Fresca',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('AguaFresca.mp3'),
             'active' => true
         ],
         [
             'id' => 3,
             'title' => 'Amigo mío',
-            'artist' => null,
+            'artist' => 'Serko',
             'audio' => '/audio/' . rawurlencode('Amigo mío.mp3'),
             'active' => true
         ],
         [
             'id' => 4,
             'title' => 'Bonito',
-            'artist' => null,
+            'artist' => 'Fondo Flamenco',
             'audio' => '/audio/' . rawurlencode('Bonito.mp3'),
             'active' => true
         ],
         [
             'id' => 5,
-            'title' => 'Buenabonitabarata',
-            'artist' => null,
+            'title' => 'Buena bonita barata',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Buenabonitabarata.mp3'),
             'active' => true
         ],
         [
             'id' => 6,
-            'title' => 'Comocamaron',
-            'artist' => null,
+            'title' => 'Como Camaron',
+            'artist' => 'Estopa',
             'audio' => '/audio/' . rawurlencode('Comocamaron.mp3'),
             'active' => true
         ],
         [
             'id' => 7,
-            'title' => 'Cuandozarpaelamor',
-            'artist' => null,
+            'title' => 'Cuando zarpa elamor',
+            'artist' => 'Camela',
             'audio' => '/audio/' . rawurlencode('Cuandozarpaelamor.mp3'),
             'active' => true
         ],
         [
             'id' => 8,
-            'title' => 'DelAmanecer',
-            'artist' => null,
+            'title' => 'Del Amanecer',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('DelAmanecer.mp3'),
             'active' => true
         ],
         [
             'id' => 9,
-            'title' => 'ElDanzarDeLasMariposas',
-            'artist' => null,
+            'title' => 'El Danzar De Las Mariposas',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('ElDanzarDeLasMariposas.mp3'),
             'active' => true
         ],
         [
             'id' => 10,
-            'title' => 'Elpatio',
-            'artist' => null,
+            'title' => 'El Patio',
+            'artist' => 'Pepe y Vizio, Delaossa',
             'audio' => '/audio/' . rawurlencode('Elpatio.mp3'),
             'active' => true
         ],
         [
             'id' => 11,
-            'title' => 'Entresobrasysobrasmefaltas',
-            'artist' => null,
+            'title' => 'Entre sobras y sobras me faltas',
+            'artist' => 'Antonio Orozco',
             'audio' => '/audio/' . rawurlencode('Entresobrasysobrasmefaltas.mp3'),
             'active' => true
         ],
         [
             'id' => 12,
-            'title' => 'LA GENT QUE ESTIMO',
-            'artist' => null,
+            'title' => 'La Gent Que Estimo',
+            'artist' => 'Oques Grasses',
             'audio' => '/audio/' . rawurlencode('LA GENT QUE ESTIMO.mp3'),
             'active' => true
         ],
         [
             'id' => 13,
-            'title' => 'Lascosturasdelalma',
-            'artist' => null,
+            'title' => 'Las costuras del alma',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Lascosturasdelalma.mp3'),
             'active' => true
         ],
         [
             'id' => 14,
-            'title' => 'Miestrellablanca',
-            'artist' => null,
+            'title' => 'Mi estrella blanca',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Miestrellablanca.mp3'),
             'active' => true
         ],
         [
             'id' => 15,
-            'title' => 'Nonecesitomas',
-            'artist' => null,
+            'title' => 'No necesito mas',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Nonecesitomas.mp3'),
             'active' => true
         ],
         [
             'id' => 16,
             'title' => 'Ojala',
-            'artist' => null,
+            'artist' => 'Fondo Flamenco',
             'audio' => '/audio/' . rawurlencode('Ojala.mp3'),
             'active' => true
         ],
         [
             'id' => 17,
             'title' => 'Orgullo',
-            'artist' => null,
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Orgullo.mp3'),
             'active' => true
         ],
         [
             'id' => 18,
             'title' => 'Pa Madrid',
-            'artist' => null,
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('Pa Madrid.mp3'),
             'active' => true
         ],
         [
             'id' => 19,
-            'title' => 'QueBonitaEres',
-            'artist' => null,
+            'title' => 'Que Bonita Eres',
+            'artist' => 'El Barrio',
             'audio' => '/audio/' . rawurlencode('QueBonitaEres.mp3'),
             'active' => true
         ],
         [
             'id' => 20,
-            'title' => 'SUPERESTRELLA',
-            'artist' => null,
+            'title' => 'Supestrella',
+            'artist' => 'Aitana',
             'audio' => '/audio/' . rawurlencode('SUPERESTRELLA.mp3'),
             'active' => true
         ],
