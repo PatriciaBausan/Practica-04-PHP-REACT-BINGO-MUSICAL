@@ -7,7 +7,8 @@ export default defineConfig({
     server: {
         port: 5174,
         proxy: {
-            '/api': 'http://localhost:8093'
-        }
-    }
+            '/api': 'http://localhost:8093',
+            '/audio': 'http://localhost:8093',
+        },
+    },
 });
