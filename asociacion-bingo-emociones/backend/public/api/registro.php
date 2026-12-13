@@ -102,10 +102,6 @@ ejecutar_api(function (): void {
 
     $usuarioId = (int) $pdo->lastInsertId();
 
-    regenerar_sesion();
-
-    $_SESSION['usuario_id'] = $usuarioId;
-
     responder_json([
         'ok' => true,
         'data' => [

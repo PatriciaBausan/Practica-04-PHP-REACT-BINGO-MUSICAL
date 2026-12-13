@@ -38,7 +38,8 @@ ejecutar_api(function (): void {
         'data' => [
             'id' => (int) $usuario['id'],
             'email' => $usuario['email'],
-            'alias' => $usuario['alias']
+            'alias' => $usuario['alias'],
+            'csrf_token' => generar_csrf()
         ]
     ]);
 });

@@ -61,6 +61,40 @@ function exigir_usuario(): int
     return $usuarioId;
 }
 
+function generar_csrf(): string
+{
+    iniciar_sesion_segura();
+
+    if (
+        !isset($_SESSION['csrf_token'])
+        || !is_string($_SESSION['csrf_token'])
+    ) {
+        $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+    }
+
+    return $_SESSION['csrf_token'];
+}
+
+function exigir_csrf(): void
+{
+    iniciar_sesion_segura();
+
+    $tokenRecibido = $_SERVER['HTTP_X_CSRF_TOKEN'] ?? null;
+    $tokenSesion = $_SESSION['csrf_token'] ?? null;
+
+    if (
+        !is_string($tokenRecibido)
+        || !is_string($tokenSesion)
+        || !hash_equals($tokenSesion, $tokenRecibido)
+    ) {
+        throw new ErrorApi(
+            'La protección CSRF no es válida.',
+            403,
+            'invalid_csrf'
+        );
+    }
+}
+
 function regenerar_sesion(): void
 {
     iniciar_sesion_segura();

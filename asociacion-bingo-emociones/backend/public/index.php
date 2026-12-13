@@ -4,7 +4,7 @@ declare(strict_types=1);
 // Si ves este saludo, Apache ejecuta PHP.
 $ahora = date('H:i:s');
 ?>
-<!doctype html>s
+<!doctype html>
 <html lang="es">
 <head>
   <meta charset="utf-8">

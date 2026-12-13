@@ -40,3 +40,262 @@ body {
 .error {
     color: #b42318;
 }
+
+.app-shell {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+.auth-grid,
+.cabecera,
+.estado-partida,
+.opciones {
+    display: flex;
+    gap: 1rem;
+}
+
+.auth-grid {
+    align-items: flex-start;
+}
+
+.auth-grid .panel {
+    flex: 1;
+}
+
+.cabecera,
+.estado-partida {
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #dde1e7;
+    border-radius: 14px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.panel label,
+.panel input,
+.panel button {
+    display: block;
+}
+
+.panel label {
+    margin: .65rem 0;
+}
+
+.panel input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: .25rem;
+}
+
+.panel button,
+.historial button {
+    background: #319b92;
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: .75rem 1rem;
+    cursor: pointer;
+}
+
+.panel button:disabled {
+    opacity: .55;
+    cursor: not-allowed;
+}
+
+.panel .secundario {
+    background: #6b7280;
+}
+
+.opciones {
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.opciones fieldset {
+    flex: 1 1 280px;
+}
+
+.chip {
+    display: inline-flex !important;
+    align-items: center;
+    gap: .35rem;
+    margin: .35rem;
+}
+
+.chip input {
+    width: auto;
+}
+
+.carton {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+    margin-top: 1rem;
+}
+
+.carton .casilla {
+    min-height: 105px;
+    background: #fff;
+    color: #111;
+    border: 2px solid #d8dde5;
+}
+
+.carton .casilla span,
+.carton .casilla small {
+    display: block;
+}
+
+.carton .casilla.marcada {
+    background: #dff4df;
+    border-color: #2f855a;
+}
+
+.cancion-actual {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.historial {
+    display: grid;
+    gap: .5rem;
+    margin-top: 1rem;
+}
+
+.mensaje {
+    padding: .75rem;
+    background: #eef6ff;
+    border-radius: 8px;
+}
+
+.pantalla-acceso {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1.25rem;
+    box-sizing: border-box;
+    background:
+        radial-gradient(ellipse at 10% 12%, rgba(49, 155, 146, .15), transparent 36%),
+        radial-gradient(ellipse at 92% 88%, rgba(232, 120, 40, .12), transparent 34%),
+        #f4f5f9;
+}
+
+.acceso-card {
+    width: min(100%, 420px);
+    box-sizing: border-box;
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #e4e7ec;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(30, 41, 59, .1);
+}
+
+.marca-acceso {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 1.25rem;
+    border-radius: 16px;
+    background: #e6f4f2;
+    color: #247e77;
+    font-size: 1.8rem;
+}
+
+.acceso-kicker {
+    color: #247e77;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.acceso-card h1 {
+    margin: .25rem 0;
+    font-size: 2rem;
+    letter-spacing: -.04em;
+}
+
+.acceso-descripcion {
+    margin: 0 0 1.5rem;
+    color: #667085;
+}
+
+.formulario-acceso label {
+    display: block;
+    margin-bottom: 1rem;
+    color: #344054;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.formulario-acceso input {
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    margin-top: .4rem;
+    padding: .8rem .9rem;
+    border: 1px solid #d0d5dd;
+    border-radius: 9px;
+    background: #fff;
+    color: #101828;
+    font: inherit;
+}
+
+.formulario-acceso input:focus {
+    outline: 3px solid rgba(49, 155, 146, .2);
+    border-color: #319b92;
+}
+
+.boton-acceso {
+    width: 100%;
+    padding: .85rem 1rem;
+    border: 0;
+    border-radius: 9px;
+    background: #247e77;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.boton-acceso:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.cambio-acceso {
+    margin-top: 1.4rem;
+    color: #667085;
+    text-align: center;
+    font-size: .9rem;
+}
+
+.cambio-acceso button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #247e77;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .auth-grid,
+    .cabecera,
+    .estado-partida {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .carton {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

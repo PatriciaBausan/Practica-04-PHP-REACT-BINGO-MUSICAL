@@ -110,6 +110,28 @@ function guardar_partida(
     $pdo->beginTransaction();
 
     try {
+        if ($requestId !== null) {
+            $consultaExistente = $pdo->prepare(
+                'SELECT id
+                 FROM partidas
+                 WHERE usuario_id = :usuario_id
+                   AND request_id = :request_id
+                 LIMIT 1
+                 FOR UPDATE'
+            );
+            $consultaExistente->execute([
+                ':usuario_id' => $usuarioId,
+                ':request_id' => $requestId,
+            ]);
+
+            $existente = $consultaExistente->fetch();
+
+            if ($existente) {
+                $pdo->commit();
+                return (int) $existente['id'];
+            }
+        }
+
         $consultaPartida = $pdo->prepare(
             'INSERT INTO partidas (
                 usuario_id,
@@ -266,14 +288,13 @@ function avanzar_partida(
                 'stale_version'
             );
         }
-
-        if ($partida['estado'] !== 'en_curso') {
+        if ($partida['estado'] === 'bingo') {
             throw new ErrorApi(
-                'Esta partida ya ha finalizado.',
-                409,
-                'game_finished'
-            );
-        }
+        'Esta partida ya ha finalizado.',
+        409,
+        'game_finished'
+    );
+}
 
         $rondaActual = (int) $partida['ronda'];
         $totalSorteo = (int) $partida['total_sorteo'];

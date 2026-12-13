@@ -66,13 +66,15 @@ ejecutar_api(function (): void {
     regenerar_sesion();
 
     $_SESSION['usuario_id'] = (int) $usuario['id'];
+    $csrfToken = generar_csrf();
 
     responder_json([
         'ok' => true,
         'data' => [
             'id' => (int) $usuario['id'],
             'email' => $usuario['email'],
-            'alias' => $usuario['alias']
+            'alias' => $usuario['alias'],
+            'csrf_token' => $csrfToken
         ]
     ]);
 });

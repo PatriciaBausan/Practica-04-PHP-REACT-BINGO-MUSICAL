@@ -75,6 +75,7 @@ function marcar_cancion(
         $consultaCanciones = $pdo->prepare(
             'SELECT
                 id,
+                origen_id,
                 posicion_sorteo,
                 posicion_carton,
                 marcada
@@ -92,7 +93,7 @@ function marcar_cancion(
 
         foreach ($canciones as $cancion) {
             $cancionesReglas[] = [
-                'id' => (int) $cancion['id'],
+                'id' => (int) $cancion['origen_id'],
                 'posicion_sorteo' =>
                     (int) $cancion['posicion_sorteo'] - 1,
                 'posicion_carton' =>
@@ -120,7 +121,7 @@ function marcar_cancion(
         $actualizarCancion = $pdo->prepare(
             'UPDATE partida_canciones
              SET marcada = TRUE
-             WHERE id = :cancion_id
+             WHERE origen_id = :cancion_id
                AND partida_id = :partida_id'
         );
 

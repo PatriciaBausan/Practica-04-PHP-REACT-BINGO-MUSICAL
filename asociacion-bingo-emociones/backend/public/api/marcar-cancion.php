@@ -10,6 +10,7 @@ ejecutar_api(function (): void {
     exigir_metodo('POST');
 
     $usuarioId = exigir_usuario();
+    exigir_csrf();
 
     $entrada = leer_json();
 
