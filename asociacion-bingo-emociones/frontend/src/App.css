@@ -112,6 +112,135 @@ body {
     background: #6b7280;
 }
 
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding: .8rem 1rem;
+    background: #fff;
+    border: 1px solid #e4e7ec;
+    border-radius: 14px;
+}
+
+.navbar-marca,
+.navbar-enlaces button {
+    border: 0;
+    background: transparent;
+    color: #344054;
+    font: inherit;
+    cursor: pointer;
+}
+
+.navbar-marca {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    color: #247e77;
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.navbar-marca span {
+    font-size: 1.5rem;
+}
+
+.navbar-enlaces {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.navbar-enlaces button {
+    padding: .6rem .8rem;
+    border-radius: 8px;
+}
+
+.navbar-enlaces button:hover,
+.navbar-enlaces button.activo {
+    background: #e6f4f2;
+    color: #247e77;
+}
+
+.navbar-enlaces .navbar-salir {
+    color: #a33434;
+}
+
+.bienvenida {
+    padding: 1rem 0 1.5rem;
+}
+
+.bienvenida h1,
+.pagina-interior h1 {
+    margin: .35rem 0 .75rem;
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
+    line-height: 1.05;
+}
+
+.bienvenida > p:last-child {
+    max-width: 600px;
+    color: #667085;
+}
+
+.como-jugar ol {
+    padding-left: 1.4rem;
+    color: #475467;
+}
+
+.como-jugar li {
+    margin: .55rem 0;
+}
+
+.boton-jugar {
+    min-width: 160px;
+    margin-top: .75rem;
+    background: #247e77 !important;
+    font-weight: 700;
+}
+
+.pagina-interior {
+    margin-top: 1rem;
+}
+
+.perfil-datos {
+    display: grid;
+    gap: .8rem;
+    max-width: 520px;
+    margin: 1.5rem 0;
+}
+
+.perfil-datos div {
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.perfil-datos dt {
+    color: #667085;
+    font-size: .85rem;
+}
+
+.perfil-datos dd {
+    margin: .25rem 0 0;
+    color: #101828;
+    font-weight: 600;
+}
+
+.ronda-estado {
+    display: flex;
+    gap: 1rem;
+}
+
+.boton-siguiente {
+    background: #247e77 !important;
+    font-weight: 700;
+}
+
+.boton-volver {
+    margin-top: 1rem;
+}
+
 .opciones {
     align-items: flex-start;
     flex-wrap: wrap;
@@ -156,6 +285,11 @@ body {
     border-color: #2f855a;
 }
 
+.carton .casilla:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
 .cancion-actual {
     display: flex;
     align-items: center;
@@ -163,10 +297,51 @@ body {
     margin-top: 1rem;
 }
 
+.cancion-actual .secundario {
+    background: #6b7280;
+}
+
+.premio {
+    padding: .9rem 1rem;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.premio-linea {
+    background: #fff3cd;
+    color: #7a4b00;
+}
+
+.premio-bingo {
+    background: #dff4df;
+    color: #1d6539;
+    font-size: 1.15rem;
+}
+
 .historial {
     display: grid;
-    gap: .5rem;
+    gap: .75rem;
     margin-top: 1rem;
+}
+
+.historial-partida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #dde1e7;
+    border-radius: 10px;
+}
+
+.historial-partida h3,
+.historial-partida p {
+    margin: 0 0 .35rem;
+}
+
+.historial-partida p {
+    color: #667085;
+    font-size: .9rem;
 }
 
 .mensaje {
@@ -297,5 +472,23 @@ body {
 
     .carton {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .navbar-enlaces {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .historial-partida,
+    .cancion-actual,
+    .estado-partida {
+        align-items: stretch;
+        flex-direction: column;
     }
 }
