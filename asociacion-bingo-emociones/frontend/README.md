@@ -1,16 +1,32 @@
-# React + Vite
+# Frontend React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center"><strong>♫</strong></p>
 
-Currently, two official plugins are available:
+Interfaz React creada con Vite para el bingo musical. Las peticiones HTTP se centralizan en `src/lib/api.js` y el proxy de desarrollo redirige `/api` hacia PHP en `http://localhost:8093`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Arranque
 
-## React Compiler
+```powershell
+npm install
+npm run dev -- --port 5174
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+El frontend estará disponible en `http://localhost:5174`.
 
-## Expanding the ESLint configuration
+## Comprobaciones
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```powershell
+npm run lint
+npm run build
+```
+
+## Responsabilidades
+
+- Consultar el catálogo activo desde PHP.
+- Mostrar carga, datos y errores del servidor.
+- Enviar emociones y temas mediante formularios controlados.
+- Mostrar partidas, rondas, marcas, línea y bingo confirmados por PHP.
+- Consultar de nuevo una partida ante una respuesta `409`.
+- Mantener cookies de sesión y enviar el token CSRF a las acciones privadas.
+
+React no calcula premios ni modifica la partida sin una respuesta confirmada por PHP.

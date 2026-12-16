@@ -377,7 +377,7 @@ body {
     height: 52px;
     display: grid;
     place-items: center;
-    margin-bottom: 1.25rem;
+    margin: 0 auto 1.25rem;
     border-radius: 16px;
     background: #e6f4f2;
     color: #247e77;
