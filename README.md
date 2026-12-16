@@ -1,9 +1,5 @@
 # Bingo musical por temas y emociones
 
-<p align="center">
-  <strong>♫</strong>
-</p>
-
 Aplicación web individual para crear y jugar partidas de bingo musical con canciones filtradas por emoción y tema. La lógica de negocio pertenece a PHP; React solo presenta y consume los datos confirmados por el servidor.
 
 ## Trabajo realizado en la práctica
